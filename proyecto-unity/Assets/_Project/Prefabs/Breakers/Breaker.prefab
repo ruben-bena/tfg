@@ -520,6 +520,7 @@ GameObject:
   - component: {fileID: 2658127693494247111}
   - component: {fileID: 6499129573591930925}
   - component: {fileID: 5758169154650867794}
+  - component: {fileID: 8967941807160812199}
   m_Layer: 0
   m_Name: Breaker
   m_TagString: Untagged
@@ -752,6 +753,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShowInfoOnGrab
   panel: {fileID: 8621372017094549798}
+--- !u!114 &8967941807160812199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8524951333148216628}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c2e7f29d0c679715ae26ff663031325, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PulsingHighlight
+  bodyRenderer: {fileID: 2524974940172853652}
+  highlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  pulseSpeed: 1.5
 --- !u!1 &8621372017094549798
 GameObject:
   m_ObjectHideFlags: 0

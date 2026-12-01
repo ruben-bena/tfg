@@ -5,20 +5,25 @@ public class PlaceBreakerStep : TutorialStep
     [SerializeField] private DinRail rail;
     [SerializeField] private Breaker target;
     [SerializeField] private int expectedSlotIndex;
+    private PulsingHighlight highlight;
+
 
     private void Awake()
     {
         ValidateReferences();
+        highlight = target.GetComponent<PulsingHighlight>();
     }
 
     public override void Enter()
     {
         rail.BreakerInserted += OnBreakerInserted;
+        highlight.enabled = true;
     }
 
     public override void Exit()
     {
         rail.BreakerInserted -= OnBreakerInserted;
+        highlight.enabled = false;
     }
 
     private void OnBreakerInserted(Breaker breaker, int slotIndex)
