@@ -18,6 +18,12 @@ public class PlaceBreakerStep : TutorialStep
     {
         rail.BreakerInserted += OnBreakerInserted;
         highlight.enabled = true;
+        bool isAlreadyPlaced = rail.GetBreakerAt(expectedSlotIndex) == target;
+        if (isAlreadyPlaced)
+        {
+            target.Lock();
+            Complete();
+        }
     }
 
     public override void Exit()
