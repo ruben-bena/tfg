@@ -8,6 +8,7 @@ public abstract class TutorialStep : MonoBehaviour
 
     public string Instruction => instruction;
     public string ButtonHint => buttonHint;
+    public bool HasButtonHint => !string.IsNullOrWhiteSpace(buttonHint);
     
     public event Action<TutorialStep> Completed;
 
