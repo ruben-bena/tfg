@@ -4,7 +4,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 [RequireComponent(typeof(XRGrabInteractable))]
-public class Breaker : MonoBehaviour
+public class Breaker : MonoBehaviour, ITerminalOwner
 {
     [SerializeField] private BreakerData data;
     [SerializeField] private TMP_Text labelText;
@@ -15,6 +15,8 @@ public class Breaker : MonoBehaviour
 
     public BreakerData Data => data;
     public bool IsLocked => grab.interactionLayers == lockedLayers;
+
+    public string DisplayName => data.ShortName;
 
     private void Awake()
     {
