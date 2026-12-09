@@ -10,6 +10,7 @@ public class Breaker : MonoBehaviour, ITerminalOwner
     [SerializeField] private TMP_Text labelText;
     [SerializeField] private TMP_Text infoText;
     [SerializeField] private InteractionLayerMask lockedLayers;
+    [SerializeField] private Lever lever;
     private XRGrabInteractable grab;
     private InteractionLayerMask freeLayers;  
 
@@ -17,6 +18,7 @@ public class Breaker : MonoBehaviour, ITerminalOwner
     public bool IsLocked => grab.interactionLayers == lockedLayers;
 
     public string DisplayName => data.ShortName;
+    public Lever Lever => lever;
 
     private void Awake()
     {
@@ -44,6 +46,11 @@ public class Breaker : MonoBehaviour, ITerminalOwner
         if (!infoText)
         {
             Debug.LogError($"{name}: Info Text is not assigned", this);
+            isValid = false;
+        }
+        if (!lever)
+        {
+            Debug.LogError($"{name}: Lever is not assigned", this);
             isValid = false;
         }
 

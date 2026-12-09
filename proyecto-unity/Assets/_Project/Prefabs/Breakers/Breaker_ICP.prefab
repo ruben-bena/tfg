@@ -60,6 +60,14 @@ PrefabInstance:
       propertyPath: data
       value: 
       objectReference: {fileID: 11400000, guid: e5b381e9a9c1a2f44b6055c70e466487, type: 2}
+    - target: {fileID: 7803415004444119119, guid: 6ea6f3541ceeff548911918c72dee121, type: 3}
+      propertyPath: startsOn
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7803415004444119119, guid: 6ea6f3541ceeff548911918c72dee121, type: 3}
+      propertyPath: isOperable
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8524951333148216628, guid: 6ea6f3541ceeff548911918c72dee121, type: 3}
       propertyPath: m_Name
       value: Breaker_ICP
