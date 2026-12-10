@@ -461,6 +461,7 @@ GameObject:
   - component: {fileID: 6017574760192154012}
   - component: {fileID: 1646625524910192453}
   - component: {fileID: 1466754055489212132}
+  - component: {fileID: 6597328857433076232}
   m_Layer: 0
   m_Name: Wire
   m_TagString: Untagged
@@ -610,6 +611,21 @@ MonoBehaviour:
   conductor: 0
   endA: {fileID: 9063337500106042205}
   endB: {fileID: 8190729901852291754}
+--- !u!114 &6597328857433076232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5070724953512243687}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c2e7f29d0c679715ae26ff663031325, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PulsingHighlight
+  bodyRenderer: {fileID: 1646625524910192453}
+  highlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  pulseSpeed: 1.5
 --- !u!1 &5200772705013728403
 GameObject:
   m_ObjectHideFlags: 0
