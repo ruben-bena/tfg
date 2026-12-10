@@ -11,8 +11,10 @@ public abstract class TutorialStep : MonoBehaviour
     public bool HasButtonHint => !string.IsNullOrWhiteSpace(buttonHint);
     
     public event Action<TutorialStep> Completed;
+    public event Action<TutorialStep, string> MistakeMade;
 
     public abstract void Enter();
     public abstract void Exit();
     protected void Complete() => Completed?.Invoke(this);
+    protected void ReportMistake(string message) => MistakeMade?.Invoke(this, message);
 }

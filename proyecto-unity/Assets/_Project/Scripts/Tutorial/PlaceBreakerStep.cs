@@ -7,7 +7,6 @@ public class PlaceBreakerStep : TutorialStep
     [SerializeField] private int expectedSlotIndex;
     private PulsingHighlight highlight;
 
-
     private void Awake()
     {
         ValidateReferences();
@@ -39,8 +38,7 @@ public class PlaceBreakerStep : TutorialStep
         bool isCorrectSlot = slotIndex == expectedSlotIndex;
         if (!isCorrectSlot)
         {
-            string logLine = $"{name}: {breaker.Data.ShortName} placed in slot {slotIndex}, expected slot {expectedSlotIndex}";
-            Debug.Log(logLine, this);
+            ReportMistake("Los interruptores van de izquierda a derecha: ICP, IGA, ID y magnetotérmico.");
             return;
         }
         target.Lock();
@@ -49,7 +47,7 @@ public class PlaceBreakerStep : TutorialStep
 
     private void ValidateReferences()
     {
-        if (!rail) Debug.LogError($"{name}: DinRail ${nameof(rail)} is not assigned", this);
-        if (!target) Debug.LogError($"{name}: Breaker ${nameof(target)} is not assigned", this);
+        if (!rail) Debug.LogError($"{name}: DinRail {nameof(rail)} is not assigned", this);
+        if (!target) Debug.LogError($"{name}: Breaker {nameof(target)} is not assigned", this);
     }
 }
